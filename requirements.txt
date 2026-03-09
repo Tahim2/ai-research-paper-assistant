@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-community
+faiss-cpu
+pypdf
+python-dotenv
+sentence-transformers
+groq
+tiktoken
+numpy
+pandas
+scikit-learn
